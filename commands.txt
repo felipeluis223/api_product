@@ -1,0 +1,5 @@
+01º Executando esse comando apenas uma vez:
+>>> npx prisma init
+
+02º Executando o prisma para os models de DB:
+>>> npm run prisma:generate
